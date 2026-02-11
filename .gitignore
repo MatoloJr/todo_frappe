@@ -53,3 +53,7 @@ jspm_packages/
 
 # Aider AI Chat
 .aider*
+
+
+todo/www/todo.html
+todo/public/frontend/
